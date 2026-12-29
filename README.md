@@ -10,7 +10,7 @@ Part of the Physical AI Spider Grid (PAI-SG) of the Statera Working Group. **S l
 
 | item | function (Taxonomy) | learning paradigm | evidence_level | S verdict (seed 777) | value (seed 777) | seeds passed |
 |---|---|---|---|---|---|---|
-| Mixture Density Network | `prediction.trajectory_forecast` | supervised | from_scratch, S budget | pass | 0.138 | 1 / 1 |
+| Mixture Density Network | `prediction.trajectory_forecast` | supervised | from_scratch, S budget | pass | 0.138 | 5 / 5 |
 
 ## Method
 
@@ -29,6 +29,12 @@ Value: skill = 1 - ADE / ADE of constant velocity (one prediction per agent; hig
 | seed | run | value | reference | minimum | loss first 10 % -> last 10 % | S verdict |
 |---|---|---|---|---|---|---|
 | 777 | `tr_mdn` | 0.138 | 0.000 | 0.000 | 1.020 -> 0.576 | pass |
+| 778 | `tr_mdn_s778` | 0.081 | 0.000 | 0.000 | 1.001 -> 0.625 | pass |
+| 779 | `tr_mdn_s779` | 0.151 | 0.000 | 0.000 | 1.053 -> 0.578 | pass |
+| 780 | `tr_mdn_s780` | 0.124 | 0.000 | 0.000 | 0.928 -> 0.585 | pass |
+| 781 | `tr_mdn_s781` | 0.106 | 0.000 | 0.000 | 1.007 -> 0.577 | pass |
+
+All 5 finished seeds: mean 0.120, range 0.081 - 0.151 (failed runs included).
 
 ![training loss](curve.png)
 
