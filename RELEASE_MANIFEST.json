@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "tr_mdn_model.pth",
+      "run": "tr_mdn",
+      "sha256": "310f297cb3f1452dc6d48e2156aa8e7de87da6e0475e84683f6a748be9d3963a",
+      "mb": 0.2
+    }
+  ]
+}
